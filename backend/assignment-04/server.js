@@ -1,4 +1,4 @@
-// server.js
+
 
 import express from "express";
 import cors from "cors";
@@ -9,7 +9,7 @@ const PORT = 4000;
 app.use(cors());
 app.use(express.json());
 
-// GET
+
 app.get("/", (req, res) => {
   res.json({
     message: "API Server is running"
@@ -35,7 +35,7 @@ app.get("/api/users", (req, res) => {
   });
 });
 
-// GET USER BY ID
+
 app.get("/api/users/:id", (req, res) => {
   res.json({
     success: true,
